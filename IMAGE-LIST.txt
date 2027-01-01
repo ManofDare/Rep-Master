@@ -1,0 +1,106 @@
+REP MASTER - picture file names
+
+Put your pictures in the docs/img folder on GitHub using EXACTLY these file names (lowercase, .jpg). .png or .webp also work.
+Any exercise without a picture keeps its drawn icon, so you can add them a few at a time.
+Tip: make each picture about 600 px wide so the app stays small.
+
+== MAIN EXERCISES (46) ==
+45-leg-press.jpg                              45° Leg Press
+ab-crunch-machine.jpg                         Ab Crunch Machine
+back-extension-machine.jpg                    Back Extension Machine
+cable-crunch.jpg                              Cable Crunch
+cable-curl.jpg                                Cable Curl
+cable-hammer-curl.jpg                         Cable Hammer Curl
+cable-woodchopper.jpg                         Cable Woodchopper
+cable-woodchoppers.jpg                        Cable Woodchoppers
+chest-supported-row.jpg                       Chest-Supported Row
+dumbbell-hammer-curl.jpg                      Dumbbell Hammer Curl
+flat-chest-press.jpg                          Flat Chest Press
+goblet-squats.jpg                             Goblet Squats
+hack-squat.jpg                                Hack Squat
+high-foot-leg-press.jpg                       High-Foot Leg Press
+hip-abductor-machine.jpg                      Hip Abductor Machine
+hip-adductor-machine.jpg                      Hip Adductor Machine
+hip-thrust.jpg                                Hip Thrust
+incline-chest-press.jpg                       Incline Chest Press
+incline-treadmill.jpg                         Incline treadmill
+incline-treadmill-walk.jpg                    Incline Treadmill Walk
+kneeling-weighted-cable-crunch.jpg            Kneeling Weighted Cable Crunch
+leg-extension.jpg                             Leg Extension
+leg-press.jpg                                 Leg Press
+leg-press-calf-raise.jpg                      Leg Press Calf Raise
+lying-leg-curl.jpg                            Lying Leg Curl
+machine-chest-press.jpg                       Machine Chest Press
+machine-lateral-raise.jpg                     Machine Lateral Raise
+machine-shoulder-press.jpg                    Machine Shoulder Press
+machine-shrug.jpg                             Machine Shrug
+neutral-grip-lat-pulldown.jpg                 Neutral-Grip Lat Pulldown
+overhead-rope-triceps-extension.jpg           Overhead Rope Triceps Extension
+pec-deck-fly.jpg                              Pec Deck Fly
+preacher-curl.jpg                             Preacher Curl
+reverse-pec-deck.jpg                          Reverse Pec Deck
+romanian-deadlift.jpg                         Romanian Deadlift
+rope-triceps-pushdown.jpg                     Rope Triceps Pushdown
+rowing-machine.jpg                            Rowing Machine
+seated-cable-row.jpg                          Seated Cable Row
+seated-calf-raise.jpg                         Seated Calf Raise
+seated-leg-curl.jpg                           Seated Leg Curl
+seated-shoulder-press.jpg                     Seated Shoulder Press
+single-arm-cable-lateral-raise.jpg            Single-Arm Cable Lateral Raise
+stationary-bike.jpg                           Stationary Bike
+triceps-dip-machine.jpg                       Triceps Dip Machine
+wide-grip-lat-pulldown.jpg                    Wide-Grip Lat Pulldown
+wrist-curl.jpg                                Wrist Curl
+
+== ALTERNATES, shown when you tap the swap button (51) ==
+45-back-extension.jpg                         45° Back Extension
+assisted-neutral-grip-pull-up.jpg             Assisted Neutral-Grip Pull-Up
+assisted-pull-up.jpg                          Assisted Pull-Up
+banded-lateral-walk.jpg                       Banded Lateral Walk
+bench-dips.jpg                                Bench Dips
+bent-over-dumbbell-rear-raise.jpg             Bent-Over Dumbbell Rear Raise
+cable-crossover.jpg                           Cable Crossover
+cable-face-pull.jpg                           Cable Face Pull
+cable-glute-kickback.jpg                      Cable Glute Kickback
+cable-hip-abduction.jpg                       Cable Hip Abduction
+cable-hip-adduction.jpg                       Cable Hip Adduction
+cable-lateral-raise.jpg                       Cable Lateral Raise
+cable-pull-through.jpg                        Cable Pull-Through
+cable-standing-leg-curl.jpg                   Cable Standing Leg Curl
+cable-wrist-curl.jpg                          Cable Wrist Curl
+captain-s-chair-knee-raise.jpg                Captain’s Chair Knee Raise
+close-grip-smith-press.jpg                    Close-Grip Smith Press
+decline-sit-up.jpg                            Decline Sit-Up
+dumbbell-bench-press.jpg                      Dumbbell Bench Press
+dumbbell-curl.jpg                             Dumbbell Curl
+dumbbell-fly.jpg                              Dumbbell Fly
+dumbbell-goblet-squat.jpg                     Dumbbell Goblet Squat
+dumbbell-lateral-raise.jpg                    Dumbbell Lateral Raise
+dumbbell-overhead-triceps-extension.jpg       Dumbbell Overhead Triceps Extension
+dumbbell-romanian-deadlift.jpg                Dumbbell Romanian Deadlift
+dumbbell-shoulder-press.jpg                   Dumbbell Shoulder Press
+dumbbell-shrug.jpg                            Dumbbell Shrug
+dumbbell-side-bend.jpg                        Dumbbell Side Bend
+dumbbell-step-up.jpg                          Dumbbell Step-Up
+dumbbell-sumo-squat.jpg                       Dumbbell Sumo Squat
+elliptical.jpg                                Elliptical
+ez-bar-curl.jpg                               EZ-Bar Curl
+flat-dumbbell-press.jpg                       Flat Dumbbell Press
+glute-bridge.jpg                              Glute Bridge
+incline-dumbbell-curl.jpg                     Incline Dumbbell Curl
+incline-dumbbell-press.jpg                    Incline Dumbbell Press
+low-to-high-cable-fly.jpg                     Low-to-High Cable Fly
+one-arm-dumbbell-row.jpg                      One-Arm Dumbbell Row
+push-ups.jpg                                  Push-Ups
+reverse-curl.jpg                              Reverse Curl
+russian-twist.jpg                             Russian Twist
+single-arm-cable-pulldown.jpg                 Single-Arm Cable Pulldown
+smith-machine-bench-press.jpg                 Smith Machine Bench Press
+smith-machine-calf-raise.jpg                  Smith Machine Calf Raise
+smith-machine-shoulder-press.jpg              Smith Machine Shoulder Press
+smith-machine-shrug.jpg                       Smith Machine Shrug
+smith-machine-squat.jpg                       Smith Machine Squat
+smith-split-squat.jpg                         Smith Split Squat
+standing-calf-raise-machine.jpg               Standing Calf Raise Machine
+straight-arm-cable-pulldown.jpg               Straight-Arm Cable Pulldown
+straight-bar-pushdown.jpg                     Straight-Bar Pushdown
